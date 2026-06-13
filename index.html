@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conducción libre 3D</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="hud">
+      <div id="run-timer" class="hidden">
+        <div id="run-name"></div>
+        <div id="run-time">0:00.000</div>
+      </div>
+      <div id="best-times">
+        <h2>Mejores tiempos</h2>
+        <ul id="best-times-list"></ul>
+      </div>
+      <div id="message" class="hidden"></div>
+      <div id="speedometer">
+        <span id="speed-value">0</span>
+        <span class="unit">km/h</span>
+      </div>
+      <div id="help">WASD / flechas conducir · Espacio freno de mano · R reposicionar</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
